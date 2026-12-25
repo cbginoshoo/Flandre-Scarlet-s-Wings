@@ -5,7 +5,7 @@ Flandre Scarlet's Wings は[『東方Ploject』][Touhou_Wiki]を原作とした�
 ![image01](https://github.com/cbginoshoo/Flandre-Scarlet-s-Wings/blob/main/image01.png)
 ## サポート  
 | Version | Minecraft | 変更履歴 | 公開日 | サポート |  
-----|----|----|----  
+----|----|----|----|----  
 | v1.0 | 1.9(15w41a)+ | 初回 | 2025/12/17 | - |  
 | v1.1 | 1.9(15w41a)+ | 1.21.2(24w36a)以降のサポート追加 | 2026/12/25 | - |  
 ## 著者  
