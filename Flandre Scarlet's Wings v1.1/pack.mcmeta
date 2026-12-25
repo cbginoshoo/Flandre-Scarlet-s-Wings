@@ -1,0 +1,19 @@
+{
+   "pack": {
+      "description": "Flandre Scarlet lookin' Elytra, for 1.9(15w41a)+",
+      "pack_format": 18,
+      "supported_formats":[18, 64],
+      "min_format": [18, 0],
+      "max_format": [999, 0]
+   },
+   "overlays": {
+      "entries": [
+         {
+            "directory": "mc24w36a",
+            "formats":[37, 64],
+            "min_format": [37, 0],
+            "max_format": [999, 0]
+         }
+      ]
+   }
+}
